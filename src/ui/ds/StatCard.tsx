@@ -11,7 +11,7 @@ const TONE: Record<DeltaTone, string> = {
   muted: colors.mutedForeground,
 };
 
-/** The design's Stat Card (X5JL1): label, a Fraunces figure, and an optional delta line. */
+/** The design's Stat Card (1:232): label, a Fraunces figure, and an optional delta line. */
 export function StatCard({
   label,
   value,

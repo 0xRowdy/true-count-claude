@@ -27,7 +27,7 @@ import {
 } from "./session";
 import { liveTables, withReplayParams } from "./tables";
 
-describe("the opening table matches design 11 (QEqUW)", () => {
+describe("the opening table matches design 11 (1:2483)", () => {
   const s = openingTable();
 
   it("calls the 4 · 2 with the point on 8", () => {

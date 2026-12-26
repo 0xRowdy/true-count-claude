@@ -119,7 +119,7 @@ const FOOTER_NOTICES = {
 } as const;
 
 /**
- * The marketing landing page (design frame Do2ZB): nav, hero with the table vignette,
+ * The marketing landing page (design frame 1:336): nav, hero with the table vignette,
  * "How it teaches", the five tables, community strategies (examples), a pricing teaser and
  * the responsible-gaming footer.
  *

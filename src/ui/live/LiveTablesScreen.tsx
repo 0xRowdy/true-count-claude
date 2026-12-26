@@ -79,7 +79,7 @@ function TableRow({ table, search }: { table: LiveTableEntry; search: string }) 
   );
 }
 
-/** `/live`: the live tables list, in the lobby panel's visual language (ZDK1x "Live tables"). */
+/** `/live`: the live tables list, in the lobby panel's visual language (1:638 "Live tables"). */
 export function LiveTablesScreen() {
   const tables = liveTables();
   // Replay params are read after mount: the prerendered HTML has no query string (hydration).

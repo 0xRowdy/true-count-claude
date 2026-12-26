@@ -1,5 +1,5 @@
 /**
- * The craps Strategy Builder's view model (design 10b, GYRRl), on top of the craps engine's
+ * The craps Strategy Builder's view model (design 10b, 1:2881), on top of the craps engine's
  * bet plans: the rule rows by phase with their edges and "Changed" tags, the selected rule's
  * editor, the "Point is 6, after 2 hits" preview and its three stat cards.
  *

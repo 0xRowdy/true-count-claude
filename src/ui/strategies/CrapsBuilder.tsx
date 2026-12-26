@@ -1,5 +1,5 @@
 /**
- * Strategy Builder: Craps (design 10b, frame GYRRl). The bet plan with its mini layout
+ * Strategy Builder: Craps (design 10b, frame 1:2881). The bet plan with its mini layout
  * preview, the rules by phase with edges and "Changed" tags, the selected-rule inspector,
  * the three stat cards, and the Game & rules, Explain and Test & submit steps.
  */

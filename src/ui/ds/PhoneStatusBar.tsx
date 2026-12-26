@@ -3,7 +3,7 @@ import { BatteryFull, Signal, Wifi } from "./icons";
 import { colors, ui } from "./tokens";
 
 /**
- * The design's Status Bar (g3jlEe): a mock phone status bar for phone-frame previews only
+ * The design's Status Bar (1:291): a mock phone status bar for phone-frame previews only
  * (the design sheet, marketing mockups). Real screens never draw one — the OS does.
  * Hidden from assistive tech: it is decoration.
  */

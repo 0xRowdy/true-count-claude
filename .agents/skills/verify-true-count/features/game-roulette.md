@@ -1,6 +1,6 @@
 # Roulette table
 
-The roulette table (design frame `dBsVJ`, "05 Roulette — Betting (bet loupe)") at `/games/roulette`: the LAST strip, the vertical layout (0 or 0/00 on top, 1–36 in three columns, dozens, columns and the even-money bets), chips on their spots (splits, corners, streets and six lines on the grid lines), the bet loupe, Total bet and summary, the house-edge pill, Clear / Undo (Rebet on an empty felt) / Spin, and the chip rack. A round runs Bet → Spin → Result → Payout.
+The roulette table (design frame `1:1058`, "05 Roulette — Betting (bet loupe)") at `/games/roulette`: the LAST strip, the vertical layout (0 or 0/00 on top, 1–36 in three columns, dozens, columns and the even-money bets), chips on their spots (splits, corners, streets and six lines on the grid lines), the bet loupe, Total bet and summary, the house-edge pill, Clear / Undo (Rebet on an empty felt) / Spin, and the chip rack. A round runs Bet → Spin → Result → Payout.
 
 ## Sub-features
 

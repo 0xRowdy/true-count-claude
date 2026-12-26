@@ -1,5 +1,5 @@
 /**
- * Strategy Builder: Blackjack (design 10, frame RYP9O). The chart editor (Totals / Pairs /
+ * Strategy Builder: Blackjack (design 10, frame 1:1898). The chart editor (Totals / Pairs /
  * Surrender), the selected-decision inspector with the EV-engine rules check, and the
  * Game & rules, Explain and Test & submit steps.
  */
@@ -449,7 +449,7 @@ function ChartTable({
 }
 
 // ---------------------------------------------------------------------------
-// Bet sizing (the 4th tab, Pencil node QQRzH)
+// Bet sizing (the 4th tab, design node 1:1960)
 // ---------------------------------------------------------------------------
 
 function RampEditor({

@@ -154,7 +154,7 @@ export default async ({ page, url, shot, log, check }) => {
     "share export carries credit and changes",
   );
 
-  // The design example (frame RYP9O) renders its six H17 changes, all rules-checked.
+  // The design example (frame 1:1898) renders its six H17 changes, all rules-checked.
   await page.goto(url("/strategies/blackjack"), { waitUntil: "networkidle" });
   await visible(page.getByRole("button", { name: "Compare (6 changes)" })).waitFor();
   await visible(

@@ -3,7 +3,7 @@ import { Gradient } from "./Gradient";
 import { CARD_SIZES, type CardSize } from "./cardSize";
 import { shadow, surfaces } from "./tokens";
 
-/** The design's Card Back (I9Udbi): cream border around a burgundy gradient field. */
+/** The design's Card Back (1:211): cream border around a burgundy gradient field. */
 export function CardBack({ size = "md" }: { size?: CardSize }) {
   const d = CARD_SIZES[size];
   return (

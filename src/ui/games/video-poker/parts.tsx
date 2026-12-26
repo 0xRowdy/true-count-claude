@@ -1,5 +1,5 @@
 /**
- * The Video Poker screen's pieces (frame xfJEh). Thin: every string and number comes from
+ * The Video Poker screen's pieces (frame 1:1332). Thin: every string and number comes from
  * `model.ts`.
  */
 

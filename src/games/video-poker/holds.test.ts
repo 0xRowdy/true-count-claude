@@ -87,7 +87,7 @@ describe("holdOutcomeCounts", () => {
 
 describe("analyzeHolds", () => {
   it("ranks the design's hand: four hearts ≈ $6.10 beats the pair of 5s ≈ $4.10 on a $5 bet", () => {
-    // Frame xfJEh: 5♥ 5♠ 9♥ Q♥ 2♥ on 9/6 Jacks or Better, 5 coins × $1.
+    // Frame 1:1332: 5♥ 5♠ 9♥ Q♥ 2♥ on 9/6 Jacks or Better, 5 coins × $1.
     const analysis = analyzeHolds(cards("5h 5s 9h Qh 2h"), getPayTable("job-9-6"), 5);
     expect(analysis.best.indices).toEqual([0, 2, 3, 4]);
     // 9 flushes and 3 queens among 47 cards: (9 × 6 + 3 × 1) / 47.

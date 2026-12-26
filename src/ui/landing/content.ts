@@ -24,7 +24,7 @@ export interface TableTile {
   image: ImageSourcePropType;
 }
 
-/** The five games, in the design's order (Do2ZB › Tiles). */
+/** The five games, in the design's order (1:336 › Tiles). */
 export const TABLES: readonly TableTile[] = [
   {
     id: "blackjack",

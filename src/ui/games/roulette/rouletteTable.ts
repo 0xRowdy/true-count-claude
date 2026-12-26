@@ -1,5 +1,5 @@
 /**
- * The Roulette table's view model (frame dBsVJ): a pure reducer over the roulette engine, plus
+ * The Roulette table's view model (frame 1:1058): a pure reducer over the roulette engine, plus
  * the selectors and copy the screen renders. React-free so it runs under vitest; the screen
  * (`RouletteScreen.tsx`) only dispatches actions and draws the result.
  *

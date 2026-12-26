@@ -18,7 +18,7 @@ import {
 const draft = exampleRoulette();
 const SIX = "sixLine:13-14-15-16-17-18";
 
-describe("the D0h320 example: High Side + Six Line + Zero", () => {
+describe("the 1:3142 example: High Side + Six Line + Zero", () => {
   it("covers 25 of 37 and reproduces the outcome table", () => {
     expect(coverage(draft.layout).label).toBe("Covers 25 of 37 numbers");
     const t = outcomeTable(draft.layout);

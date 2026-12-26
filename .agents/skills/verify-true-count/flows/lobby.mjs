@@ -1,5 +1,5 @@
 /* global document, innerWidth -- page.evaluate callbacks run in the browser */
-// Lobby (/lobby, frame ZDK1x). Proves: a new player sees an honest empty lobby (games "Not
+// Lobby (/lobby, frame 1:638). Proves: a new player sees an honest empty lobby (games "Not
 // started", a "Start here" hero, no streak, no accuracy); `?demo=1` swaps in the labelled sample
 // history (streak, per-game accuracy and levels, a weak-spot hero) without saving anything;
 // links follow the route map; nothing scrolls sideways on a phone.

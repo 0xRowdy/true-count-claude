@@ -1,6 +1,6 @@
 /**
  * The Tableside design-system sheet: every token and component on one page, laid out like
- * the design's "Design System — Tableside" frame (bi8Au), then the variants and shared
+ * the design's "Design System — Tableside" frame (1:3), then the variants and shared
  * primitives the sheet does not show. It is the visual test bed for src/ui/ds.
  */
 

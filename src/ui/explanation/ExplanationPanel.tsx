@@ -312,7 +312,7 @@ function HandHeader({
 }
 
 /**
- * The verdict as the dealer's coach note (the design's Coach Note, p3Ojh3), toned as the verdict
+ * The verdict as the dealer's coach note (the design's Coach Note, 1:217), toned as the verdict
  * is: a good call in green, a near-tie or close miss as the blue information note — a coin flip
  * is information, not a blunder — and a clear mistake in orange. Then what it cost and what it
  * was graded against.

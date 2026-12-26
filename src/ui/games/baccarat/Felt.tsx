@@ -16,7 +16,7 @@ import { chipStack, formatAmount } from "./baccaratTable";
 import { Minus } from "@/ui/ds/icons";
 import { baccaratPalette as pal } from "./palette";
 
-/** The felt (design "Felt", pgZXh): radial glow, rounded bottom corners. */
+/** The felt (design "Felt", 1:1554): radial glow, rounded bottom corners. */
 export function FeltSurface({ children }: { children: ReactNode }) {
   const id = `felt${useId().replace(/[^a-zA-Z0-9]/g, "")}`;
   return (
@@ -106,7 +106,7 @@ function tagFor(s: BetSettlement | undefined): { text: string; fill: string; ink
 }
 
 /**
- * A bet spot (design "Spot PLAYER", UJsKQ): label and odds along the bottom, the chip stack
+ * A bet spot (design "Spot PLAYER", 1:1580): label and odds along the bottom, the chip stack
  * top-left, the stake (betting) or the result tag (payout) beside it. Tap adds the selected
  * chip; long-press takes one back (Undo and Clear are the button equivalents).
  */

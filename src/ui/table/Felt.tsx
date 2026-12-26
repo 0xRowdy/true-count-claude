@@ -1,6 +1,6 @@
 /**
- * The blackjack felt and the things printed or placed on it (frames CcmBm, N6Lcl, WSAfm,
- * w7wLdL): the radial-gradient cloth with its wooden rail, the dealer tray and shoe, the
+ * The blackjack felt and the things printed or placed on it (frames 1:847, 1:896, 1:934,
+ * 1:996): the radial-gradient cloth with its wooden rail, the dealer tray and shoe, the
  * hands in their outlines, the pills that name totals and actions, the bet spot and its chip
  * stack, and the payout stack.
  */

@@ -1,6 +1,6 @@
 # Live tables
 
-Routes: `/live` (list) and `/live/craps` (design 11, frame `QEqUW`). Flow:
+Routes: `/live` (list) and `/live/craps` (design 11, frame `1:2483`). Flow:
 `.agents/skills/verify-true-count/flows/live-craps.mjs`.
 
 ## What it is

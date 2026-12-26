@@ -1,6 +1,6 @@
 # Craps strategy builder
 
-`/strategies/craps` (design frame GYRRl), built on the craps engine's bet plans (`src/games/craps/plan.ts`). The example draft is "Pass, Odds & Press the 6/8", forked from @rail_rita's "Low-Edge Place 6 & 8" (3 changes).
+`/strategies/craps` (design frame 1:2881), built on the craps engine's bet plans (`src/games/craps/plan.ts`). The example draft is "Pass, Odds & Press the 6/8", forked from @rail_rita's "Low-Edge Place 6 & 8" (3 changes).
 
 ## Sub-features
 

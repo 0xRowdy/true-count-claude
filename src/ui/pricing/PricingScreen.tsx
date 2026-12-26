@@ -124,7 +124,7 @@ const LEGAL = [
 ] as const;
 
 /**
- * Pricing & purchase (design frame VcZwn), inside the app shell with no active nav item.
+ * Pricing & purchase (design frame 1:2753), inside the app shell with no active nav item.
  * Monthly/Yearly changes the prices, choosing a plan updates "Your order" (its trial dates
  * counted from today, after mount), and the FAQ opens and closes.
  *

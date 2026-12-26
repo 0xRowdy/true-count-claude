@@ -1,5 +1,5 @@
 /* global document, innerWidth -- page.evaluate callbacks run in the browser */
-// Craps table (/games/craps, frame lUiCl). Proves, on seed 337 (rolls 4-2, 4-5, 3-3): three full
+// Craps table (/games/craps, frame 1:1243). Proves, on seed 337 (rolls 4-2, 4-5, 3-3): three full
 // rounds through Bet → Roll → Result → Payout; the pass line, 3x odds behind it and a place 8;
 // the coach catching a hard 6 as a mistake and taking it back before the roll; the design's
 // result ("Six, the hard way" / "Point made · front line winner", +$46 · 10 + 36 odds, the

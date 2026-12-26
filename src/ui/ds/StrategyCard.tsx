@@ -22,7 +22,7 @@ export interface StrategyCardProps {
   style?: StyleProp<ViewStyle>;
 }
 
-/** The design's Strategy Card (c337cs). */
+/** The design's Strategy Card (1:267). */
 export function StrategyCard({
   rank,
   title,

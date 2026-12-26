@@ -6,7 +6,7 @@ text checks. Final iOS runtime verification and physical Android acceptance rema
 open. The October SDK 57 artifacts and results below are historical evidence.
 
 Scope comes from the user's MVP request, `CONTEXT.md`, accepted ADRs, the 18 frames
-in `design/Truecount-claude.pen`, and platform issue
+in `design/Truecount-claude.fig`, and platform issue
 [#13](https://github.com/0xRowdy/true-count-claude/issues/13). Existing branding is
 Tableside; the repository and bundle identifiers retain True Count.
 
@@ -17,26 +17,29 @@ exclude working local strategy editing, all five games, training, history or bac
 
 ## Design coverage
 
-| Frame                              | Implemented surface                 | Behavioral proof                        |
-| ---------------------------------- | ----------------------------------- | --------------------------------------- |
-| `bi8Au` Design System              | `/design-system`                    | `design-system`                         |
-| `Do2ZB` Landing                    | `/`                                 | `landing`, `links`                      |
-| `aLrYu` Onboarding                 | `/onboarding`                       | `onboarding`                            |
-| `ZDK1x` Lobby                      | `/lobby`                            | `lobby`                                 |
-| `CcmBm` Blackjack betting          | `/play`                             | `play-round`                            |
-| `N6Lcl` Blackjack mistake          | `/play`                             | `blackjack-coach`                       |
-| `WSAfm` Blackjack result           | `/play`                             | `play-round`, `no-hole-card`            |
-| `w7wLdL` Blackjack payout          | `/play`                             | `play-round`, `early-surrender`         |
-| `dBsVJ` Roulette                   | `/games/roulette`                   | `game-roulette`                         |
-| `lUiCl` Craps                      | `/games/craps`                      | `game-craps`                            |
-| `xfJEh` Video Poker                | `/games/video-poker`                | `game-video-poker`                      |
-| `gu3Mf` Baccarat                   | `/games/baccarat`                   | `game-baccarat`                         |
-| `LvXnf` Progress                   | `/progress`                         | `progress`                              |
-| `RYP9O` Blackjack strategy builder | `/strategies/blackjack`             | `strategies`, `strategy-handoff`        |
-| `QEqUW` Multiplayer presentation   | `/live/craps`, explicitly simulated | `live-craps`                            |
-| `VcZwn` Pricing                    | `/pricing`, explicitly a preview    | `pricing`                               |
-| `GYRRl` Craps strategy builder     | `/strategies/craps`                 | `strategy-craps`, `strategy-handoff`    |
-| `D0h320` Roulette strategy builder | `/strategies/roulette`              | `strategy-roulette`, `strategy-handoff` |
+The design moved from Pencil (`.pen`) to OpenPencil (`.fig`) on 2026-12-26; frame IDs here are
+the `.fig` node IDs.
+
+| Frame                               | Implemented surface                 | Behavioral proof                        |
+| ----------------------------------- | ----------------------------------- | --------------------------------------- |
+| `1:3` Design System                 | `/design-system`                    | `design-system`                         |
+| `1:336` Landing                     | `/`                                 | `landing`, `links`                      |
+| `1:536` Onboarding                  | `/onboarding`                       | `onboarding`                            |
+| `1:638` Lobby                       | `/lobby`                            | `lobby`                                 |
+| `1:847` Blackjack betting           | `/play`                             | `play-round`                            |
+| `1:896` Blackjack mistake           | `/play`                             | `blackjack-coach`                       |
+| `1:934` Blackjack result            | `/play`                             | `play-round`, `no-hole-card`            |
+| `1:996` Blackjack payout            | `/play`                             | `play-round`, `early-surrender`         |
+| `1:1058` Roulette                   | `/games/roulette`                   | `game-roulette`                         |
+| `1:1243` Craps                      | `/games/craps`                      | `game-craps`                            |
+| `1:1332` Video Poker                | `/games/video-poker`                | `game-video-poker`                      |
+| `1:1417` Baccarat                   | `/games/baccarat`                   | `game-baccarat`                         |
+| `1:1604` Progress                   | `/progress`                         | `progress`                              |
+| `1:1898` Blackjack strategy builder | `/strategies/blackjack`             | `strategies`, `strategy-handoff`        |
+| `1:2483` Multiplayer presentation   | `/live/craps`, explicitly simulated | `live-craps`                            |
+| `1:2753` Pricing                    | `/pricing`, explicitly a preview    | `pricing`                               |
+| `1:2881` Craps strategy builder     | `/strategies/craps`                 | `strategy-craps`, `strategy-handoff`    |
+| `1:3142` Roulette strategy builder  | `/strategies/roulette`              | `strategy-roulette`, `strategy-handoff` |
 
 Flow names refer to `.agents/skills/verify-true-count/flows/<name>.mjs`.
 Rendered screenshots and `result.json` files are under `.verify/evidence/`.

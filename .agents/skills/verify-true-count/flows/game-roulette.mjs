@@ -1,5 +1,5 @@
 /* global document -- page.evaluate callbacks run in the browser */
-// Roulette table (/games/roulette, frame dBsVJ): two full rounds through Bet → Spin → Result →
+// Roulette table (/games/roulette, frame 1:1058): two full rounds through Bet → Spin → Result →
 // Payout with ?seed=, the bet loupe (long-press a number), chips on split lines, the bankroll
 // and LAST strip updating, the wheel choice in the rules sheet, and the coach catching the
 // American top line (the one bet the engine rates worse than the wheel's own edge).

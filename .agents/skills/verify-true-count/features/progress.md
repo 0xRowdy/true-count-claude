@@ -1,6 +1,6 @@
 # Progress & Mastery
 
-Real local training stats (design frame `LvXnf`), computed from the progress store (`src/state/progress.ts`, selectors in `progressSelectors.ts`). Blackjack is bridged from the Session log (Play and the drills); the other tables record through `recordDecision` / `recordHand`.
+Real local training stats (design frame `1:1604`), computed from the progress store (`src/state/progress.ts`, selectors in `progressSelectors.ts`). Blackjack is bridged from the Session log (Play and the drills); the other tables record through `recordDecision` / `recordHand`.
 
 ## Sub-features
 

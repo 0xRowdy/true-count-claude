@@ -1,5 +1,5 @@
 /**
- * Colours the baccarat frame (gu3Mf, "08 Baccarat — Payout") uses as literals rather than
+ * Colours the baccarat frame (1:1417, "08 Baccarat — Payout") uses as literals rather than
  * design variables, named once here so the components never carry a raw hex value. Bead
  * colours reuse the design's own tokens, as the frame does.
  */

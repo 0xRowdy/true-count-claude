@@ -1,5 +1,5 @@
 /**
- * The single-player craps table (/games/craps, frame lUiCl) as a pure view model.
+ * The single-player craps table (/games/craps, frame 1:1243) as a pure view model.
  *
  * Everything the screen shows and does is a function of `GameState`: the betting window with
  * undo / clear / rebet, the spots on the felt, the roll (seeded dice from the engine), the coach

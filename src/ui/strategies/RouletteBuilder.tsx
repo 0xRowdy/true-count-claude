@@ -1,5 +1,5 @@
 /**
- * Strategy Builder: Roulette (design 10c, frame D0h320). The interactive betting layout,
+ * Strategy Builder: Roulette (design 10c, frame 1:3142). The interactive betting layout,
  * coverage, the exact "What happens on each spin" table, the progression selector and its
  * warning, session rules, the selected-bet inspector, and the Game & rules, Explain and
  * Test & submit steps.

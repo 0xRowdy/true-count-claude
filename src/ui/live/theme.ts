@@ -1,5 +1,5 @@
 /**
- * Colours the live table's design (QEqUW) uses as literals rather than variables, named here
+ * Colours the live table's design (1:2483) uses as literals rather than variables, named here
  * so the screen never carries a raw hex value (the same convention as `surfaces` in the DS).
  */
 

@@ -1,5 +1,5 @@
 /**
- * Strategy chart colours, from the Strategy Builder's chart legend (RYP9O, "Legend" dedDM):
+ * Strategy chart colours, from the Strategy Builder's chart legend (1:1898, "Legend" 1:1962):
  * Hit on paper, Stand on the 1K-chip amber, Double on coach blue, Double-else-stand on a light
  * blue, Surrender on ink-muted. The design's legend has no Split swatch; Split takes the 500
  * chip's violet so the five families stay distinct.

@@ -276,7 +276,7 @@ export function SessionHistoryRow({ summary }: { summary: SessionSummary }) {
 
 /**
  * The history as a table, for wide screens: the design's Recent sessions table (Progress,
- * LvXnf) — a `--muted` header row, hairline rows, figures right-aligned. Phones get
+ * 1:1604) — a `--muted` header row, hairline rows, figures right-aligned. Phones get
  * `SessionHistoryRow` instead, because six columns do not fit 360pt.
  */
 export function SessionHistoryTable({ summaries }: { summaries: readonly SessionSummary[] }) {

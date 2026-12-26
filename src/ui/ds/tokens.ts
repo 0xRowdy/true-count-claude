@@ -1,8 +1,8 @@
 /**
  * Tableside design tokens.
  *
- * `penVariables` mirrors every variable of the Tableside design file (`design/Truecount-claude.pen`,
- * `GetVariables()`) 1:1, under the same shadcn-style names. Everything else in this file is derived
+ * `penVariables` mirrors every variable of the Tableside design file (`design/Truecount-claude.fig`,
+ * `openpencil variables`) 1:1, under the same shadcn-style names. Everything else in this file is derived
  * from it, so a token changed in the design is changed here in exactly one place.
  *
  * Screens import `colors`, `space`, `radius` and `type` — never a raw hex value.
@@ -257,7 +257,7 @@ export const textScale = {
   fixed: 1,
 } as const;
 
-/** The design's font families (the `.pen` values). */
+/** The design's font families (the design file's values). */
 export const fonts = {
   display: v["--font-display"],
   ui: v["--font-ui"],

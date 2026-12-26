@@ -1,6 +1,6 @@
 # Landing page
 
-The marketing page at `/` (design frame `Do2ZB`): nav, hero with the felt-table vignette built from design-system parts (Card Back, Playing Card, Chip, Coach Note), "How it teaches" 01–04, the five tables, community strategies (seeded example data, labelled as examples), a pricing teaser and the responsible-gaming footer. It replaced the old engine dev harness.
+The marketing page at `/` (design frame `1:336`): nav, hero with the felt-table vignette built from design-system parts (Card Back, Playing Card, Chip, Coach Note), "How it teaches" 01–04, the five tables, community strategies (seeded example data, labelled as examples), a pricing teaser and the responsible-gaming footer. It replaced the old engine dev harness.
 
 ## Sub-features
 

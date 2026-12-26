@@ -22,7 +22,7 @@ export default async ({ page, url, shot, check }) => {
   await shot("step-1");
   await visible(page.getByRole("button", { name: "Continue" })).click();
 
-  // Step 2: goal and games (the design's frame aLrYu).
+  // Step 2: goal and games (the design's frame 1:536).
   await visible(page.getByRole("progressbar", { name: "Step 2 of 3" })).waitFor();
   check(
     await visible(page.getByText("Skill: I've played a few times")).isVisible(),

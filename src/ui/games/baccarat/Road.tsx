@@ -12,7 +12,7 @@ const FILL = { P: pal.beadPlayer, B: pal.beadBanker, T: pal.beadTie } as const;
 const NAME = { P: "Player", B: "Banker", T: "Tie" } as const;
 
 /**
- * The scoreboard (design "Bead Road", UFDOD): "BEAD ROAD · THIS SHOE" with the legend counts,
+ * The scoreboard (design "Bead Road", 1:1421): "BEAD ROAD · THIS SHOE" with the legend counts,
  * a 12 × 6 grid with the latest bead ringed in gold, and a toggle to the big road.
  */
 export function Road({

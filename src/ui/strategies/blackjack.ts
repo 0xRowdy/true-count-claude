@@ -1,5 +1,5 @@
 /**
- * The blackjack Strategy Builder's view model (design 10, RYP9O): the chart a draft holds,
+ * The blackjack Strategy Builder's view model (design 10, 1:1898): the chart a draft holds,
  * how it differs from the strategy it was forked from, and whether each cell it changes is
  * right for the draft's Rule Set.
  *

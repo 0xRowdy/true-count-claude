@@ -64,7 +64,7 @@ const GAP = 3;
 export type ChartDensity = keyof typeof DENSITY;
 
 /**
- * Each code's swatch, from the Strategy Builder's legend (RYP9O): Hit on paper, Stand amber,
+ * Each code's swatch, from the Strategy Builder's legend (1:1898): Hit on paper, Stand amber,
  * Double blue, Double-else-stand light blue, Surrender grey. Split, which that legend does not
  * show, is violet. The shape of the chart reads before a single letter does.
  */

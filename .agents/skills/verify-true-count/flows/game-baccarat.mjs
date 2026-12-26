@@ -1,5 +1,5 @@
 /* global document, innerWidth, getComputedStyle -- page.evaluate callbacks run in the browser */
-// Baccarat table (/games/baccarat, frame gu3Mf). Proves: with a fixed ?seed the table plays full
+// Baccarat table (/games/baccarat, frame 1:1417). Proves: with a fixed ?seed the table plays full
 // coups through Bet → Deal → Result → Payout; the coach (default "mistakes") catches a Tie bet
 // before the deal and takes it back; the practice bankroll settles each coup (Banker pays 0.95:1)
 // and survives a reload; the bead road records every coup with the latest bead ringed; the draws
@@ -254,7 +254,7 @@ export default async ({ page, url, shot, log, check }) => {
   check(true, `bankroll persisted across reload: ${money(expected)}`);
 
   // Seed 7 deals Tie, Player, Tie, Player 7–1, Banker 8–3. Burn the first two coups, then a
-  // winning payout turns the bankroll green (gu3Mf).
+  // winning payout turns the bankroll green (1:1417).
   const amountColor = () =>
     visible(page.getByLabel(/^Practice bankroll /)).evaluate(
       (e) => getComputedStyle(e.lastElementChild).color,

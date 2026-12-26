@@ -132,7 +132,7 @@ const TRIP_PRESETS = [
 const WIDE = 1040;
 
 /**
- * Onboarding (design frame aLrYu shows step 2): skill, then goal and games, then an optional
+ * Onboarding (design frame 1:536 shows step 2): skill, then goal and games, then an optional
  * trip date and name. Every answer is written to the player profile as it is made, and the
  * "Your starting point" panel follows it live. Finishing or skipping marks the player
  * onboarded and goes to the lobby.

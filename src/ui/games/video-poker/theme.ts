@@ -1,5 +1,5 @@
 /**
- * The video poker machine's own palette (frame xfJEh): a dark-blue cabinet instead of felt.
+ * The video poker machine's own palette (frame 1:1332): a dark-blue cabinet instead of felt.
  * The design uses these as literals rather than variables, so they are named here once and the
  * screen never carries a raw hex value.
  */

@@ -58,7 +58,7 @@ function roll(
   return { ...r, state: showPayout(showResult(r.state)) };
 }
 
-/** The design's state (lUiCl): $10 pass, point 6 with 3x odds ($30), place 8 for $12. */
+/** The design's state (1:1243): $10 pass, point 6 with 3x odds ($30), place 8 for $12. */
 function designTable(coach: "asked" | "mistakes" | "every" = "every") {
   let s = withSeed(initialGame(), 7);
   s = bet(s, PASS, 10, coach);

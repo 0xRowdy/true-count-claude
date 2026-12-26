@@ -33,7 +33,7 @@ import { useCrapsGame } from "./useCrapsGame";
 /** Phone-width column, centred on desktop. */
 const COLUMN = 430;
 
-/** `/games/craps` — the single-player craps table (frame 06, lUiCl). */
+/** `/games/craps` — the single-player craps table (frame 06, 1:1243). */
 export function CrapsScreen({ seed }: { seed?: string }) {
   const g = useCrapsGame(seed);
   // "Test in trainer" (`?strategy=<id>`): which plan is under test, for reference at the rail.

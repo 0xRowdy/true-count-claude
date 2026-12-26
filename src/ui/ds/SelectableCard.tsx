@@ -4,7 +4,7 @@ import { colors, radius, surfaces, ui } from "./tokens";
 
 /**
  * A large radio option: icon box, title, description, radio dot. The design's Onboarding goal
- * cards (cviGu / EAt7z). Selected: gold border, gold wash, gold icon box, filled radio.
+ * cards (1:557 / 1:564). Selected: gold border, gold wash, gold icon box, filled radio.
  */
 export function SelectableCard({
   title,

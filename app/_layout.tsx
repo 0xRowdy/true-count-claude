@@ -92,7 +92,7 @@ function RootStack() {
         name="(tabs)"
         options={{ title: "Tableside", contentStyle: { backgroundColor: ds.background } }}
       />
-      {/* The marketing pages draw their own top bar (frames Do2ZB, aLrYu). */}
+      {/* The marketing pages draw their own top bar (frames 1:336, 1:536). */}
       <Stack.Screen name="index" options={{ title: "Tableside" }} />
       <Stack.Screen name="onboarding" options={{ title: "Get started · Tableside" }} />
       {/*
@@ -120,7 +120,7 @@ function RootStack() {
         options={{ title: "Privacy Policy · Tableside", headerShown: NATIVE }}
       />
       <Stack.Screen name="play" options={{ title: "Blackjack" }} />
-      {/* The sheet is not an AppShell page (it mirrors frame bi8Au). */}
+      {/* The sheet is not an AppShell page (it mirrors frame 1:3). */}
       <Stack.Screen
         name="design-system"
         options={{ title: "Design system · Tableside", headerShown: NATIVE }}

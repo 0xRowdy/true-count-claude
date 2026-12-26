@@ -1,5 +1,5 @@
 /**
- * The Roulette table (frame dBsVJ, "05 Roulette — Betting (bet loupe)"), route
+ * The Roulette table (frame 1:1058, "05 Roulette — Betting (bet loupe)"), route
  * `/games/roulette`. Thin: the round, the coach and every number come from `rouletteTable.ts`
  * over the pure engine in `src/games/roulette`.
  *

@@ -1,5 +1,5 @@
 /**
- * The Tableside blackjack table, as words and numbers (frames CcmBm, N6Lcl, WSAfm, w7wLdL).
+ * The Tableside blackjack table, as words and numbers (frames 1:847, 1:896, 1:934, 1:996).
  *
  * Everything the felt prints is read off the engine's state or the configured Rule Set here,
  * never typed into the screen: "BLACKJACK PAYS 3 TO 2" is the table's payout, "Soft 17" is

@@ -1,5 +1,5 @@
 /**
- * Progress & Mastery (design frame LvXnf): game tabs, range, level ring with the next level's
+ * Progress & Mastery (design frame 1:1604): game tabs, range, level ring with the next level's
  * criteria, four stat cards, weekly accuracy, accuracy by decision type with the weak spot,
  * achievements, the practice bankroll, session stats and recent sessions.
  *

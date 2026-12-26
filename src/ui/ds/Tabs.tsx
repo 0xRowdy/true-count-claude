@@ -5,7 +5,7 @@ import { colors, textScale, ui } from "./tokens";
 
 /**
  * Content-width tabs in a bordered card, the chosen one on muted (the design's Progress game
- * tabs, Jtp35). Scrolls sideways on narrow screens rather than wrapping.
+ * tabs, 1:1610). Scrolls sideways on narrow screens rather than wrapping.
  */
 export function Tabs<T extends string>({
   options,

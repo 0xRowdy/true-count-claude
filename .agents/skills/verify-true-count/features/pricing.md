@@ -1,6 +1,6 @@
 # Pricing
 
-`/pricing` (design frame `VcZwn`), inside the App Shell with no active nav item. Purchases go through `usePurchase` (ADR-0007, `account.md`); in a build with no backend, which is what CI and `launch` build, **no payment is ever processed**.
+`/pricing` (design frame `1:2753`), inside the App Shell with no active nav item. Purchases go through `usePurchase` (ADR-0007, `account.md`); in a build with no backend, which is what CI and `launch` build, **no payment is ever processed**.
 
 ## Sub-features
 

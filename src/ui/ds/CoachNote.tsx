@@ -32,7 +32,7 @@ export interface CoachAction {
 }
 
 /**
- * The design's Coach Note (p3Ojh3): the dealer's note on paper, with a coloured left edge per
+ * The design's Coach Note (1:217): the dealer's note on paper, with a coloured left edge per
  * variant (hint blue, mistake orange, good-call green), a title, the why, and up to two actions.
  */
 export function CoachNote({
@@ -128,7 +128,7 @@ const styles = StyleSheet.create({
   },
   header: { flexDirection: "row", alignItems: "center", gap: 10 },
   who: { flex: 1 },
-  // One row, as in N6Lcl: a long label ("Take it back & surrender") wraps inside its button
+  // One row, as in 1:896: a long label ("Take it back & surrender") wraps inside its button
   // rather than pushing the other button onto a second row.
   actions: { flexDirection: "row", gap: 8 },
   button: {

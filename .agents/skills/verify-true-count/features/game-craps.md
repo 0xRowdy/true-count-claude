@@ -1,6 +1,6 @@
 # Craps
 
-The single-player craps table (design frame `lUiCl`, route `/games/craps`): the ROLLS history strip ("6 hard", "9", "6 point"), the dice and the stickman's call ("Six, the hard way" / "Point made · front line winner"), the phone layout (place 4 5 SIX 8 NINE 10 with payouts and the ON/OFF puck, COME, FIELD, DON'T COME · BAR 12, Center bets, PASS LINE with chips and the "ODDS 3x" tag, DON'T PASS BAR), the win tag ("+$46 · 10 + 36 odds"), Marcus's note, "Edit bets · $52" and "Come-out roll" / "Roll". Phases Bet → Roll → Result → Payout.
+The single-player craps table (design frame `1:1243`, route `/games/craps`): the ROLLS history strip ("6 hard", "9", "6 point"), the dice and the stickman's call ("Six, the hard way" / "Point made · front line winner"), the phone layout (place 4 5 SIX 8 NINE 10 with payouts and the ON/OFF puck, COME, FIELD, DON'T COME · BAR 12, Center bets, PASS LINE with chips and the "ODDS 3x" tag, DON'T PASS BAR), the win tag ("+$46 · 10 + 36 odds"), Marcus's note, "Edit bets · $52" and "Come-out roll" / "Roll". Phases Bet → Roll → Result → Payout.
 
 ## Sub-features
 

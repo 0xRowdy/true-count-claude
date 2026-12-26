@@ -1,5 +1,5 @@
 /* global document, innerWidth -- page.evaluate callbacks run in the browser */
-// Video Poker (/games/video-poker, frame xfJEh). Proves, with ?seed=1981: two full hands through
+// Video Poker (/games/video-poker, frame 1:1332). Proves, with ?seed=1981: two full hands through
 // Bet → Hold & draw → Result → Payout; a deliberately worse hold (the pair of 9s over four
 // hearts) is stopped by the coach's mistake note *before* the draw, with the cards on screen,
 // and "Hold the better cards" takes it back; the hint (asked for) applies its holds; the

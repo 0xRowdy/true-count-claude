@@ -1,5 +1,5 @@
 /**
- * Colours the craps table design (lUiCl) uses as literals rather than variables, named here so
+ * Colours the craps table design (1:1243) uses as literals rather than variables, named here so
  * the screen never carries a raw hex value (the same convention as `surfaces` in the DS).
  */
 

@@ -1,5 +1,5 @@
 /**
- * The roulette Strategy Builder's view model (design 10c, D0h320), on top of the roulette
+ * The roulette Strategy Builder's view model (design 10c, 1:3142), on top of the roulette
  * engine: coverage, the exact per-spin outcome table, the selected bet's facts and amount
  * controls, the progression warning, and the differences from the original layout.
  *

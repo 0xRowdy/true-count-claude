@@ -6,7 +6,7 @@ import { Gradient } from "./Gradient";
 import { surfaces, ui } from "./tokens";
 
 /**
- * The design's Chip Rack (e2gA4): the wooden rail with every denomination; the selected chip
+ * The design's Chip Rack (1:321): the wooden rail with every denomination; the selected chip
  * gets a gold ring, and the caption says what a tap does.
  */
 export function ChipRack({

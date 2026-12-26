@@ -114,7 +114,7 @@ function Felt({ children }: { children: ReactNode }) {
 }
 
 /**
- * The craps layout of design 11 (QEqUW): the roll call and the bet timer, the six box numbers
+ * The craps layout of design 11 (1:2483): the roll call and the bet timer, the six box numbers
  * with the puck and every player's chips, come, field, don't come, the pass line with your tag,
  * the don't pass bar, and the center bets column.
  */

@@ -1,6 +1,6 @@
 # Roulette strategy builder
 
-`/strategies/roulette` (design frame D0h320), built on the roulette engine (`analyzeBets`, `describeSpot`, `validateBets`, progressions). The example draft is "High Side + Six Line + Zero", forked from @wheelwatcher's "Classic Bond Spread" at half size with a tighter stop-loss (2 changes).
+`/strategies/roulette` (design frame 1:3142), built on the roulette engine (`analyzeBets`, `describeSpot`, `validateBets`, progressions). The example draft is "High Side + Six Line + Zero", forked from @wheelwatcher's "Classic Bond Spread" at half size with a tighter stop-loss (2 changes).
 
 ## Sub-features
 

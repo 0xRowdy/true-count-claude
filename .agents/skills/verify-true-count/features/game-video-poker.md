@@ -1,6 +1,6 @@
 # Video Poker
 
-The video poker machine (design frame `xfJEh`, route `/games/video-poker`): a two-column pay table with the coach's target line lit, five cards with HOLD buttons and KEEP tags, the dealt-hand line and BET, Marcus's hint or mistake note, Speed and Draw. Phases Bet → Hold & draw → Result → Payout.
+The video poker machine (design frame `1:1332`, route `/games/video-poker`): a two-column pay table with the coach's target line lit, five cards with HOLD buttons and KEEP tags, the dealt-hand line and BET, Marcus's hint or mistake note, Speed and Draw. Phases Bet → Hold & draw → Result → Payout.
 
 ## Sub-features
 

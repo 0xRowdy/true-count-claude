@@ -1,5 +1,5 @@
 /**
- * The Lobby (design frame ZDK1x): the app's home after onboarding.
+ * The Lobby (design frame 1:638): the app's home after onboarding.
  *
  * Greeting, trip line and practice streak from the profile and the progress store; the
  * "Up next" hero picks the weakest category; "Your games" shows each game's accuracy, level

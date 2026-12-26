@@ -1,5 +1,5 @@
 /**
- * The Video Poker table (frame xfJEh) as a pure view model: phases, the coach's timing, what to
+ * The Video Poker table (frame 1:1332) as a pure view model: phases, the coach's timing, what to
  * record into progress, and every string and number the screen shows. The React screen only
  * holds a `VpState`, calls these functions from its handlers and renders the view helpers.
  *

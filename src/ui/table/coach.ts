@@ -1,5 +1,5 @@
 /**
- * The dealer-coach at the Tableside table (frame N6Lcl): when to speak, and what to say.
+ * The dealer-coach at the Tableside table (frame 1:896): when to speak, and what to say.
  *
  * The player chooses how often the coach speaks up in onboarding (`profile.coach`):
  *

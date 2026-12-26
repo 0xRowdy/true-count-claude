@@ -4,9 +4,9 @@ import { colors, surfaces, textScale, ui } from "./tokens";
 export const TABLE_PHASES = ["Bet", "Deal", "Result", "Payout"] as const;
 
 /**
- * The design's Phase Stepper (bXiVQ): numbered steps with a bar each. The current step
+ * The design's Phase Stepper (1:308): numbered steps with a bar each. The current step
  * (0-based) is solid gold with a bold label; finished steps keep a dimmed gold bar and a muted
- * label (frames N6Lcl, WSAfm, w7wLdL); steps still to come are on the border colour.
+ * label (frames 1:896, 1:934, 1:996); steps still to come are on the border colour.
  */
 export function PhaseStepper({
   current,

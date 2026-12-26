@@ -1,5 +1,5 @@
 /**
- * Colours for the Strategy Builder frames (RYP9O, GYRRl, D0h320). Everything maps to a design
+ * Colours for the Strategy Builder frames (1:1898, 1:2881, 1:3142). Everything maps to a design
  * token (`colors`, `surfaces`) where the design has one; the few the design file only uses as
  * literals (the Ds swatch, translucent washes, the felt highlight) are named here once, so the
  * screens never carry a raw hex value.
@@ -8,7 +8,7 @@
 import type { ChartCode } from "@/engine";
 import { colors, surfaces } from "@/ui/ds";
 
-/** Design literals with no variable in the .pen file. */
+/** Design literals with no variable in the design file. */
 const literal = {
   doubleElseStand: "#7FA8F2",
   doubleElseStandInk: "#0B1A3A",

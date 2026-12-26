@@ -5,7 +5,7 @@ dist/
 pnpm-lock.yaml
 design/
 docs/research/
-*.pen
+*.fig
 .claude/
 .mcp.json
 convex/_generated/

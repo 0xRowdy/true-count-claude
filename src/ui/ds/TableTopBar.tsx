@@ -5,7 +5,7 @@ import { MIN_TAP } from "./tap";
 import { colors, textScale, type, ui } from "./tokens";
 
 /**
- * The design's Table Top Bar (DqrMq): back, the game and its rules line, the practice
+ * The design's Table Top Bar (1:297): back, the game and its rules line, the practice
  * bankroll, and the rules/strategy book.
  */
 export function TableTopBar({
@@ -24,7 +24,7 @@ export function TableTopBar({
   /** Practice chips; omitted until known (e.g. read from storage after mount). */
   bankroll?: number;
   bankrollLabel?: string;
-  /** The amount's colour: gold by default, `--correct` while a payout lands (w7wLdL). */
+  /** The amount's colour: gold by default, `--correct` while a payout lands (1:996). */
   bankrollColor?: string;
   onBack?: () => void;
   onBook?: () => void;

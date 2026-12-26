@@ -1,4 +1,4 @@
-// Play (Tableside table, frames CcmBm/N6Lcl/WSAfm/w7wLdL): bet, deal, act, settle, collect, back to betting.
+// Play (Tableside table, frames 1:847/1:896/1:934/1:996): bet, deal, act, settle, collect, back to betting.
 // Proves: the felt prints the configured rules, a chip tapped onto the spot sets the wager, Deal deals face-up
 // cards, an in-hand action resolves the round, the Result names the outcome and reviews the hand's decisions
 // (each with its Explanation one tap away), Collect moves to the Payout, and the LAST strip records the round.

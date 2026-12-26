@@ -33,7 +33,7 @@ const fork = (rules: RuleSet): BlackjackDraft => ({
   cells: {},
 });
 
-describe("the RYP9O example: S17 basic strategy re-made for H17", () => {
+describe("the 1:1898 example: S17 basic strategy re-made for H17", () => {
   const draft = resetToBasic(fork(H17));
 
   it("has exactly the six H17 changes, in reading order", () => {

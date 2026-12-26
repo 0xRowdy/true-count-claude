@@ -1,5 +1,5 @@
 /* global document, innerWidth -- page.evaluate runs in the browser */
-// Roulette strategy builder (/strategies/roulette, frame D0h320): the design's example layout
+// Roulette strategy builder (/strategies/roulette, frame 1:3142): the design's example layout
 // renders the engine's numbers (Covers 25 of 37, the per-spin table, −$2.70) and they move
 // when a bet changes.
 const visible = (loc) => loc.filter({ visible: true }).first();

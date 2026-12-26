@@ -106,7 +106,7 @@ export default async ({ page, url, shot, log, check }) => {
   );
   await shot("sheet-1440");
 
-  // The whole sheet at the design's 2180 width, for side-by-side with frame bi8Au.
+  // The whole sheet at the design's 2180 width, for side-by-side with frame 1:3.
   await page.setViewportSize({ width: 2180, height: 4200 });
   await page.waitForTimeout(300);
   await shot("sheet-2180");

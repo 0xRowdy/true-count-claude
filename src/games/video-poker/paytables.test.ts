@@ -10,7 +10,7 @@ import {
 
 describe("pay tables", () => {
   it("shows the design's 9/6 Jacks or Better column at five coins", () => {
-    // Frame xfJEh, "Pay Table".
+    // Frame 1:1332, "Pay Table".
     expect(payTableColumn(getPayTable("job-9-6"), 5).map((r) => [r.label, r.coins])).toEqual([
       ["Royal Flush", 4000],
       ["Straight Flush", 250],

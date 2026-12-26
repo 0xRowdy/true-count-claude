@@ -1,6 +1,6 @@
 # Baccarat table
 
-The baccarat table (design frame `gu3Mf`, "08 Baccarat — Payout"), on the pure engine in `src/games/baccarat`: an 8-deck seeded shoe with the burn and the cut card, the third-card tableau, settlement, the bead road and big road, exact house edges, and the coach's copy. Phone-first; centred in a 430-wide column on desktop.
+The baccarat table (design frame `1:1417`, "08 Baccarat — Payout"), on the pure engine in `src/games/baccarat`: an 8-deck seeded shoe with the burn and the cut card, the third-card tableau, settlement, the bead road and big road, exact house edges, and the coach's copy. Phone-first; centred in a 430-wide column on desktop.
 
 ## Sub-features
 

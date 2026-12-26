@@ -1,5 +1,5 @@
 /**
- * Video Poker (frame xfJEh): a 9/6 Jacks or Better machine by default, with Deuces Wild and
+ * Video Poker (frame 1:1332): a 9/6 Jacks or Better machine by default, with Deuces Wild and
  * Double Double Bonus behind the book icon. Bet → Hold & draw → Result → Payout.
  *
  * The state and every rule live in `model.ts`; this component holds the state, runs the deal

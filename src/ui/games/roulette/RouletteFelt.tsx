@@ -1,5 +1,5 @@
 /**
- * The vertical roulette layout on felt (frame dBsVJ, "Felt Layout" JKQdr): the even-money
+ * The vertical roulette layout on felt (frame 1:1058, "Felt Layout" 1:1080): the even-money
  * column, the dozens, the 0 (and 00) over 1–36 in three columns, the column bets, the chips on
  * their spots (splits and corners on the grid lines) and the bet loupe.
  */

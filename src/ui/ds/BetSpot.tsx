@@ -4,7 +4,7 @@ import { FeltText } from "./FeltText";
 import { colors, surfaces, ui } from "./tokens";
 
 /**
- * The design's Bet Spot (I8XUJG): an outlined area on the felt with a label and its payout.
+ * The design's Bet Spot (1:213): an outlined area on the felt with a label and its payout.
  * Pressable when `onPress` is set (place a bet); `active` brightens the outline.
  */
 export function BetSpot({

@@ -44,7 +44,7 @@ export interface ButtonProps {
   testID?: string;
 }
 
-/** The design's Button/Primary · Secondary · Ghost · Table (node ids CF3yA, uAI8V, Q3LPsQ, K8XQN). */
+/** The design's Button/Primary · Secondary · Ghost · Table (node ids 1:173, 1:176, 1:179, 1:182). */
 export function Button({
   label,
   onPress,

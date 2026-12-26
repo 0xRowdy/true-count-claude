@@ -1,5 +1,5 @@
 /**
- * A simulated "live" craps table (design 11, QEqUW).
+ * A simulated "live" craps table (design 11, 1:2483).
  *
  * There is no backend (ADR-0003): the other players are deterministic, seeded bots, each
  * running a bet plan (`plan.ts`) in a named style — "Pass + odds", "Don't pass", "Iron Cross",

@@ -110,7 +110,7 @@ export interface FeltProps {
 }
 
 /**
- * The phone craps layout of frame 06 (lUiCl): the dice and roll call, the six box numbers with
+ * The phone craps layout of frame 06 (1:1243): the dice and roll call, the six box numbers with
  * the puck, come, field, don't come with the Center bets sheet, the pass line with your chips and
  * odds, and the don't pass bar. Tap a spot to bet the selected chip; long-press to take it off.
  */

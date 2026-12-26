@@ -22,7 +22,7 @@ import {
 
 const draft = exampleCraps();
 
-describe("the GYRRl example: Pass, Odds & Press the 6/8", () => {
+describe("the 1:2881 example: Pass, Odds & Press the 6/8", () => {
   it("reproduces the design's stat cards: $78, −$78, ≈ 0.6%", () => {
     const stats = planStats(draft.plan, { point: 6, hits: 2 });
     expect(previewLabel({ point: 6, hits: 2 })).toBe("Point is 6, after 2 hits");

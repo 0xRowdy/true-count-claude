@@ -9,7 +9,7 @@ export interface SegmentOption<T extends string> {
 
 /**
  * Equal-width segments on a muted track; the chosen one is paper with ink text. The design's
- * Onboarding "How often the coach speaks up" control (oe14b). Behaves as a radio group.
+ * Onboarding "How often the coach speaks up" control (1:625). Behaves as a radio group.
  */
 export function SegmentedControl<T extends string>({
   options,

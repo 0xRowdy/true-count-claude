@@ -1,4 +1,4 @@
-// Blackjack coach (frame N6Lcl, then WSAfm): a wrong play is caught before it reaches the cards.
+// Blackjack coach (frame 1:896, then 1:934): a wrong play is caught before it reaches the cards.
 // Proves, with the profile's coach on "mistakes": standing on everything soon stands where the chart says
 // otherwise; the hand pauses on a mistake Coach Note ("Hold on: … is a …", reason from the explanation
 // engine) with "Take it back & <play>" and "Keep my stand"; taking it back plays the right move; the Result

@@ -1,5 +1,5 @@
 /**
- * The live tables list (`/live`), as the lobby's "Live tables" panel names them (ZDK1x).
+ * The live tables list (`/live`), as the lobby's "Live tables" panel names them (1:638).
  *
  * Only craps has a simulated multiplayer table; its seat count comes from the engine's table.
  * Blackjack and roulette are not simulated yet, so they say "Opens soon" and point at the

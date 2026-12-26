@@ -1,5 +1,5 @@
 /**
- * Bet plans — the craps Strategy Builder (design 10b, GYRRl).
+ * Bet plans — the craps Strategy Builder (design 10b, 1:2881).
  *
  * A plan is a list of rules by phase: what to bet on every come-out, what to add once a point is
  * set, what to do when a place bet wins (collect, press, regress, take down — by 1st, 2nd and

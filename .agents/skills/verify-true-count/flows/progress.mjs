@@ -1,5 +1,5 @@
 /* global document, innerWidth -- page.evaluate callbacks run in the browser */
-// Progress & Mastery (/progress, frame LvXnf). Proves: a new player gets honest empty states
+// Progress & Mastery (/progress, frame 1:1604). Proves: a new player gets honest empty states
 // (level 0, "—" accuracy, locked achievements, no sessions) and a labelled way to load sample
 // data; with `?demo=1` every panel fills from the progress store (level ring + criteria, stat
 // cards, weekly bars, decision types + weak spot, achievements, bankroll, session stats,

@@ -1,10 +1,10 @@
 # Design system (Tableside)
 
-The Tableside design system (`src/ui/ds`): tokens mirroring the design file's variables, Fraunces + Inter, the 17 reusable components of the design (frame `bi8Au`) and the shared primitives the screens build on. `/design-system` renders all of it on one page, laid out like the design sheet, and is the visual test bed.
+The Tableside design system (`src/ui/ds`): tokens mirroring the design file's variables, Fraunces + Inter, the 17 reusable components of the design (frame `1:3`) and the shared primitives the screens build on. `/design-system` renders all of it on one page, laid out like the design sheet, and is the visual test bed.
 
 ## Sub-features
 
-- Tokens: colour swatches for every `.pen` colour variable (App surface, Table, Coach & feedback, Suits, Chips, Supporting), type scale, spacing & radius
+- Tokens: colour swatches for every design-file colour variable (App surface, Table, Coach & feedback, Suits, Chips, Supporting), type scale, spacing & radius
 - Components: Button (Primary/Secondary/Ghost/Table, sm/md/lg), Badge, Chip (6 denominations, selectable), Playing Card (4-colour, sm/md/lg, face down), Card Back, Bet Spot, Coach Note (hint/mistake/good), Stat Card, App Header (route-aware nav), Strategy Card, phone Status Bar, Table Top Bar, Phase Stepper, Chip Rack
 - Primitives: Avatar, ProgressBar, SegmentedControl, Tabs, SelectableCard, ToggleChip, Panel, ListRow, Die, AppShell
 
@@ -14,7 +14,7 @@ The Tableside design system (`src/ui/ds`): tokens mirroring the design file's va
 
 ## Driving it with Playwright
 
-`flows/design-system.mjs`: load → Fraunces/Inter faces `loaded` and applied (computed `font-family` of the title and a button) → every component by role/name (buttons, `img` "Ace of spades"…, "$25 chip"…, progressbar "Step 1 of 4: Bet") → App Header link hrefs follow the route map and Lobby is `aria-current=page` → pick the $100 chip (radio, `aria-checked`) and the rack caption follows → toggle a game chip (checkbox) → screenshots at 1440, 2180 (the design's width, compare with frame `bi8Au`) and 390 (no sideways scroll).
+`flows/design-system.mjs`: load → Fraunces/Inter faces `loaded` and applied (computed `font-family` of the title and a button) → every component by role/name (buttons, `img` "Ace of spades"…, "$25 chip"…, progressbar "Step 1 of 4: Bet") → App Header link hrefs follow the route map and Lobby is `aria-current=page` → pick the $100 chip (radio, `aria-checked`) and the rack caption follows → toggle a game chip (checkbox) → screenshots at 1440, 2180 (the design's width, compare with frame `1:3`) and 390 (no sideways scroll).
 
 ## Gotchas
 

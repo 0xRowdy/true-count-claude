@@ -1,5 +1,5 @@
 /**
- * Colours the blackjack frames (CcmBm, N6Lcl, WSAfm, w7wLdL) use as literals rather than
+ * Colours the blackjack frames (1:847, 1:896, 1:934, 1:996) use as literals rather than
  * design variables, named once here so the table's components never carry a raw hex value.
  * Everything that *is* a design variable comes from `@/ui/ds/tokens`.
  */

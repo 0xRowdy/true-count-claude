@@ -1,6 +1,6 @@
 # Lobby
 
-The app's home after onboarding (design frame `ZDK1x`): a time-of-day greeting with the player's name, the trip countdown and how table-ready they are, the practice streak, an "Up next" hero that picks the weakest decision category, "Your games" (accuracy, level, progress and next step per game), and the rail: live tables, today's drill with this week's practice ticks, and the community feed. Followed strategies sit under the games.
+The app's home after onboarding (design frame `1:638`): a time-of-day greeting with the player's name, the trip countdown and how table-ready they are, the practice streak, an "Up next" hero that picks the weakest decision category, "Your games" (accuracy, level, progress and next step per game), and the rail: live tables, today's drill with this week's practice ticks, and the community feed. Followed strategies sit under the games.
 
 ## Sub-features
 

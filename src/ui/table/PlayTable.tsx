@@ -1,6 +1,6 @@
 /**
- * The Play surface, Tableside (frames CcmBm 04a Betting, N6Lcl 04b Dealing · mistake caught,
- * WSAfm 04c Result, w7wLdL 04d Payout): a full round of blackjack on the felt — bet, deal,
+ * The Play surface, Tableside (frames 1:847 04a Betting, 1:896 04b Dealing · mistake caught,
+ * 1:934 04c Result, 1:996 04d Payout): a full round of blackjack on the felt — bet, deal,
  * act, settle, collect — in a phone-width column, centred on a wide screen.
  *
  * The constraints are requirements rather than taste (CONTEXT.md):
@@ -649,7 +649,7 @@ export function PlayTable() {
 
 // --- On the felt ---------------------------------------------------------------------------
 
-/** "Keep bets near 2% of your bankroll." — the bankroll tip on the felt (CcmBm). */
+/** "Keep bets near 2% of your bankroll." — the bankroll tip on the felt (1:847). */
 function BankrollTip({ compact, expanded = false }: { compact: boolean; expanded?: boolean }) {
   return (
     <View
@@ -679,7 +679,7 @@ function CollectHint({ round }: { round: RoundState }) {
   );
 }
 
-/** The win stack and its label: "+$100 / paid 1:1" (w7wLdL). */
+/** The win stack and its label: "+$100 / paid 1:1" (1:996). */
 function PayoutStack({ net, paid }: { net: number; paid: string }) {
   if (net <= 0) {
     return (
@@ -710,7 +710,7 @@ const HISTORY_STYLE: Record<HistoryChip["tone"], { bg: string; fg: string }> = {
   push: { bg: colors.muted, fg: colors.mutedForeground },
 };
 
-/** The "LAST" strip: the Session's latest rounds, newest first (CcmBm, w7wLdL). */
+/** The "LAST" strip: the Session's latest rounds, newest first (1:847, 1:996). */
 function HistoryRail({
   chips,
   highlightNewest,
@@ -1039,7 +1039,7 @@ function InsuranceBar({ stake, onDecide }: { stake: number; onDecide: (take: boo
   );
 }
 
-/** The caught mistake, pointing up at the hand it paused (N6Lcl). */
+/** The caught mistake, pointing up at the hand it paused (1:896). */
 function MistakeLayer({
   caught,
   legal,

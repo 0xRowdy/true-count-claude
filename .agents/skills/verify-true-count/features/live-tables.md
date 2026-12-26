@@ -1,6 +1,6 @@
 # Live tables
 
-Routes: `/live` (table list) and `/live/craps` (simulated multiplayer craps, design frame QEqUW).
+Routes: `/live` (table list) and `/live/craps` (simulated multiplayer craps, design frame 1:2483).
 Flow: `flows/live-craps.mjs`.
 
 There is no backend (ADR-0003). The craps table is a local, seeded simulation built on

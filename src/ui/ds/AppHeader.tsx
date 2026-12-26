@@ -37,7 +37,7 @@ const ICONS_ONLY = 1040;
 const COMPACT = 640;
 
 /**
- * The design's App Header (wxeZn): logo, the five nav items (the `active` one highlighted),
+ * The design's App Header (1:239): logo, the five nav items (the `active` one highlighted),
  * the practice-chip pill, notifications and the player's avatar.
  *
  * Width is measured after mount (onLayout), never read during render, so the prerendered HTML

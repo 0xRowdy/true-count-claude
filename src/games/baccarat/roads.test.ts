@@ -10,7 +10,7 @@ const seq = (letters: string) =>
     .split("")
     .map((l) => winnerCoup(l as "P" | "B" | "T"));
 
-/** The design's bead road (frame gu3Mf, "BEAD ROAD · THIS SHOE"), column by column. */
+/** The design's bead road (frame 1:1417, "BEAD ROAD · THIS SHOE"), column by column. */
 const DESIGN_ROAD = "BBPBTP PBBBPB PPBTBB PBPBBP PBPBTB BPPBP";
 
 describe("bead road", () => {

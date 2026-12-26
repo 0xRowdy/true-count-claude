@@ -19,7 +19,7 @@ import { cards } from "./test-helpers";
 const analyze = (hand: string, id: PayTableId = "job-9-6", coins = 5) =>
   analyzeHolds(cards(hand), getPayTable(id), coins);
 
-describe("the design's hint (frame xfJEh)", () => {
+describe("the design's hint (frame 1:1332)", () => {
   // 5♥ 5♠ 9♥ Q♥ 2♥ on 9/6 Jacks or Better, 5 coins × $1.
   const analysis = analyze("5h 5s 9h Qh 2h");
 

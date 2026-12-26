@@ -1,6 +1,6 @@
 # Onboarding
 
-Three steps at `/onboarding` (design frame `aLrYu` shows step 2): **1 skill** ("I'm brand new" / "I've played a few times" / "I play regularly"), **2 goal and games** (Have fun / Learn before a trip / Master strategy, plus game chips), **3 trip date and name** (both optional). Every answer is written to the local player profile (`updateProfile`, key `tableside/profile/v1`) as it is made.
+Three steps at `/onboarding` (design frame `1:536` shows step 2): **1 skill** ("I'm brand new" / "I've played a few times" / "I play regularly"), **2 goal and games** (Have fun / Learn before a trip / Master strategy, plus game chips), **3 trip date and name** (both optional). Every answer is written to the local player profile (`updateProfile`, key `tableside/profile/v1`) as it is made.
 
 ## Sub-features
 

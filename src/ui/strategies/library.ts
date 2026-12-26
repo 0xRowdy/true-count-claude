@@ -326,7 +326,7 @@ export function draftChangeCount(draft: StrategyDraft): number {
 }
 
 // ---------------------------------------------------------------------------
-// The design's three example drafts (frames RYP9O, GYRRl, D0h320)
+// The design's three example drafts (frames 1:1898, 1:2881, 1:3142)
 // ---------------------------------------------------------------------------
 
 export const EXAMPLE_IDS: Readonly<Record<StrategyGame, string>> = {

@@ -1,6 +1,6 @@
 # Play — the Tableside blackjack table
 
-Unscored simulated table play on the felt (design frames CcmBm 04a Betting, N6Lcl 04b Dealing · mistake caught, WSAfm 04c Result, w7wLdL 04d Payout): bet, deal, act, settle, collect. A phone-width column, centred on desktop.
+Unscored simulated table play on the felt (design frames 1:847 04a Betting, 1:896 04b Dealing · mistake caught, 1:934 04c Result, 1:996 04d Payout): bet, deal, act, settle, collect. A phone-width column, centred on desktop.
 
 ## Sub-features
 

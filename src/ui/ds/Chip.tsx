@@ -4,7 +4,7 @@ import { chipColors, chipLabel, chipSpotPaths, formatMoney, type ChipValue } fro
 import { colors, shadow, surfaces, textScale, ui } from "./tokens";
 
 /**
- * The design's Chip (R2Oc4o): a 52pt practice chip with six edge spots, an inlay ring and the
+ * The design's Chip (1:190): a 52pt practice chip with six edge spots, an inlay ring and the
  * denomination. Selectable chips (with `onPress` or `selected`) sit in a 56pt slot that shows the
  * gold ring of the Chip Rack when selected.
  */

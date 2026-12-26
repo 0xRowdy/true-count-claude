@@ -1,4 +1,4 @@
-// Craps strategy builder (/strategies/craps, frame GYRRl): the design's example plan renders
+// Craps strategy builder (/strategies/craps, frame 1:2881): the design's example plan renders
 // the engine's numbers ($78 on the table, −$78 worst roll, ≈ 0.6% blended edge) and they move
 // when a rule changes.
 const visible = (loc) => loc.filter({ visible: true }).first();

@@ -1,5 +1,5 @@
 /**
- * The baccarat table (design frame gu3Mf, "08 Baccarat — Payout"), phone-first and centred in a
+ * The baccarat table (design frame 1:1417, "08 Baccarat — Payout"), phone-first and centred in a
  * phone-width column on desktop.
  *
  * Bet → Deal (P B P B, then third cards per the tableau, one card at a time) → Result → Payout.
@@ -65,7 +65,7 @@ export function BaccaratScreen({ seed }: { seed?: string }) {
   const settled = new Map(table.settlement?.bets.map((s) => [s.bet, s]) ?? []);
   // Chips stay movable while a caught note is open: the mistake is already recorded.
   const betting = phase === "bet";
-  // The amount turns --correct while a winning payout lands (gu3Mf), as on the blackjack table.
+  // The amount turns --correct while a winning payout lands (1:1417), as on the blackjack table.
   const bankrollColor =
     phase === "payout" && (table.settlement?.net ?? 0) > 0 ? colors.correct : colors.primary;
   const broke =
@@ -363,7 +363,7 @@ function Outcome({
   );
 }
 
-/** The design's "Coach Inline" (pY4gH): lightbulb, title, body, on paper with a blue edge. */
+/** The design's "Coach Inline" (1:1594): lightbulb, title, body, on paper with a blue edge. */
 function InlineNote({ note }: { note: TableNote }) {
   return (
     <View style={styles.inline} role="note" accessibilityLabel={`Coach note: ${note.title}`}>

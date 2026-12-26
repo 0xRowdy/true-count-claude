@@ -11,7 +11,7 @@ const TONE: Record<BadgeTone, string> = {
   mistake: colors.mistake,
 };
 
-/** The design's Badge (VMvcV): a muted pill with a 12pt icon and a 12pt medium label. */
+/** The design's Badge (1:185): a muted pill with a 12pt icon and a 12pt medium label. */
 export function Badge({
   label,
   icon: Icon = Circle,

@@ -44,7 +44,7 @@ const TONE_ACCENT = {
   mistake: colors.mistake,
 } as const;
 
-/** "11 Multiplayer Table — Craps" (QEqUW): a practice table with simulated players. */
+/** "11 Multiplayer Table — Craps" (1:2483): a practice table with simulated players. */
 export function LiveCrapsScreen() {
   const t = useLiveCraps();
   const [width, setWidth] = useState<number | null>(null);

@@ -1,5 +1,5 @@
 /**
- * The pieces the three Strategy Builders share (frames RYP9O, GYRRl, D0h320): the builder
+ * The pieces the three Strategy Builders share (frames 1:1898, 1:2881, 1:3142): the builder
  * head (breadcrumb, title, draft badge, attribution bar, actions), the 4-step rail, the
  * inspector's building blocks, and the notes and notices.
  */

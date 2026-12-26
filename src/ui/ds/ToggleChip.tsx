@@ -5,7 +5,7 @@ import { colors, radius, ui } from "./tokens";
 
 /**
  * A pill that toggles on and off, with a check when on (the design's Onboarding game chips,
- * BHUju). On: foreground fill, background ink. Behaves as a checkbox.
+ * 1:580). On: foreground fill, background ink. Behaves as a checkbox.
  */
 export function ToggleChip({
   label,

@@ -146,7 +146,7 @@ guessing, and knows what each decision or bet earns or costs.
   - game images: `assets/games/*.jpg`;
   - avatars: `assets/avatars/`;
   - app icons: `assets/`;
-  - the 18-frame MVP design: `design/Truecount-claude.pen`;
+  - the 18-frame MVP design: `design/Truecount-claude.fig`;
   - generated comps: `design/mvp-assets/`.
 - **Absent, do not fabricate:** real users, testimonials, ratings, press, partnerships, usage
   metrics, a real community, a confirmed price, and any accessibility certification.

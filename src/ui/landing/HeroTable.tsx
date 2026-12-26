@@ -15,7 +15,7 @@ import {
 } from "@/ui/ds";
 import { GraduationCap } from "@/ui/ds/icons";
 
-/** The vignette's own coordinate space, as drawn in the design (frame NwWF2). */
+/** The vignette's own coordinate space, as drawn in the design (frame 1:367). */
 export const HERO_TABLE_WIDTH = 664;
 export const HERO_TABLE_HEIGHT = 560;
 /** Without the pill and the coach note (phones show the note full width under the table). */
@@ -25,7 +25,7 @@ const FELT_ONLY_HEIGHT = 536;
 const FELT = { w: 600, h: 500, top: 24, rail: 12 };
 
 /**
- * The hero's table vignette (Do2ZB › NwWF2), built from design-system parts: a felt half-table
+ * The hero's table vignette (1:336 › 1:367), built from design-system parts: a felt half-table
  * with the dealer's 7 up, the player's 12, a $25 bet, the session pill and the coach's hint.
  * Laid out in absolute design coordinates and scaled as a whole to fit narrower screens.
  */

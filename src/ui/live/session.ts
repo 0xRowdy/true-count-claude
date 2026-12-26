@@ -1,5 +1,5 @@
 /**
- * The view model beneath the simulated live craps table (design 11, QEqUW).
+ * The view model beneath the simulated live craps table (design 11, 1:2483).
  *
  * React-free on purpose (it runs under vitest): everything here is a pure function of the
  * engine's plain-data `LiveTableState`. The screen holds the state; the timer, the seed draw
@@ -116,7 +116,7 @@ function must(
 }
 
 /**
- * The table as the design draws it (frame QEqUW): point 8, Dee shooting, the 4 · 2 just
+ * The table as the design draws it (frame 1:2483): point 8, Dee shooting, the 4 · 2 just
  * called, your $25 pass line with 3x odds, and the bots' bets down for the next roll.
  *
  * The opening hand is played for real on the engine. Starting bankrolls and records are then

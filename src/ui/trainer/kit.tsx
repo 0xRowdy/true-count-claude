@@ -3,7 +3,7 @@
  * Statistics — and the Play table's panel, built from `src/ui/ds`.
  *
  * The screens have no frames of their own in the design, so this applies the language of its
- * desktop pages (Lobby ZDK1x, Progress LvXnf, Strategy Builder RYP9O): a Fraunces page title,
+ * desktop pages (Lobby 1:638, Progress 1:1604, Strategy Builder 1:1898): a Fraunces page title,
  * `--card` panels on `--background`, muted overline group titles, table header rows on
  * `--muted`, Stat Cards for scores, felt for cards on the table.
  *
@@ -211,7 +211,7 @@ const STAT_TONE: Readonly<Record<Tone, DeltaTone>> = {
   info: "muted",
 };
 
-/** A row of the design's Stat Cards (X5JL1), wrapping on a phone. */
+/** A row of the design's Stat Cards (1:232), wrapping on a phone. */
 export function StatCards({
   cards,
 }: {
@@ -248,7 +248,7 @@ const BADGE: Readonly<Record<Tone, { tone: BadgeTone; icon: LucideIcon }>> = {
   info: { tone: "muted", icon: Info },
 };
 
-/** A status pill: the design's Badge (VMvcV) with an icon that says what kind of status it is. */
+/** A status pill: the design's Badge (1:185) with an icon that says what kind of status it is. */
 export function ToneBadge({ label, tone = "neutral" }: { label: string; tone?: Tone }) {
   const b = BADGE[tone];
   return <Badge label={label} tone={b.tone} icon={b.icon} style={styles.badge} />;
